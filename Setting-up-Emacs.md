@@ -27,3 +27,5 @@ Put this lisp in your `.emacs` (thanks [Sean Farley](https://github.com/seanfarl
   (set-char-table-range composition-function-table (car char-regexp)
                         `([,(cdr char-regexp) 0 font-shape-gstring]))))
 ```
+
+Note! If you get `error in process filter: Attempt to shape unibyte text`, check out [this issue](https://github.com/tonsky/FiraCode/issues/42)
