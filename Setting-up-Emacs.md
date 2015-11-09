@@ -29,3 +29,9 @@ Put this lisp in your `.emacs` (thanks [Sean Farley](https://github.com/seanfarl
 ```
 
 Note! If you get `error in process filter: Attempt to shape unibyte text`, check out [this issue](https://github.com/tonsky/FiraCode/issues/42)
+
+If you're using the latest [railwaycat Mac port](https://github.com/railwaycat/homebrew-emacsmacport) of Emacs, you can instead use:
+
+```elisp
+(mac-auto-operator-composition-mode)
+```
