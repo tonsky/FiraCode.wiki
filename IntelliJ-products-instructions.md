@@ -7,4 +7,7 @@ editor.enable.optional.ligatures=true
 ```
 - Restart your IDE
 
-_NOTE:_ There’s an issue on OS X when Fira Code Light is used instead of Regular weigth by default ([discussion](https://github.com/tonsky/FiraCode/issues/96#issuecomment-167119788)). To work around that, do not install Light weight at all.
+_NOTE:_ IDEA support of ligatures is considered experimental. E.g. scroll performance may be very slow. It has been [reported here](https://youtrack.jetbrains.com/issue/IDEA-127539#comment=27-1267636)
+
+_NOTE:_ There’s an issue on OS X when Fira Code Light is used instead of Regular weigth by default ([discussion](https://github.com/tonsky/FiraCode/issues/96#issuecomment-167119788)). To work around that, do not install Light weight at all. **(this is fixed in latest 16 EAP)**
+
