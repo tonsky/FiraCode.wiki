@@ -3,6 +3,7 @@ There's no straightforward way to enable font ligatures in RStudio even if it's 
 1. Close RStudio
 2. Open [RStudio dir]\www\index.htm
 3. Add following code between `<body>` and `</body>`:
+
     `<style>*{text-rendering: optimizeLegibility;}</style>`
 4. Restart Rstudio
 
