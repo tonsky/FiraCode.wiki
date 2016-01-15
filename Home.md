@@ -7,3 +7,11 @@ Here’s how to enable ligatures in:
 - [BBEdit](https://github.com/tonsky/FiraCode/wiki/BBEdit-instructions)
 - [RStudio](https://github.com/tonsky/FiraCode/wiki/RStudio-instructions)
 - [LightTable](https://github.com/tonsky/FiraCode/wiki/LightTable-instructions)
+
+Installing font:
+
+- Windows, Mac: 
+  - double-click font file, click “Install font”
+- Linux: 
+  - the same
+  - if double-clicking doesn’t work, see [this page](https://github.com/tonsky/FiraCode/wiki/Linux-instructions)
