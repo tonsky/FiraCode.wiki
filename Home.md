@@ -1,4 +1,4 @@
-Here’s how to enable ligatures in:
+### How to enable ligatures
 
 - [Atom](https://github.com/tonsky/FiraCode/wiki/Atom-instructions)
 - [IntelliJ products](https://github.com/tonsky/FiraCode/wiki/Intellij-products-instructions) (IDEA etc)
@@ -8,10 +8,11 @@ Here’s how to enable ligatures in:
 - [RStudio](https://github.com/tonsky/FiraCode/wiki/RStudio-instructions)
 - [LightTable](https://github.com/tonsky/FiraCode/wiki/LightTable-instructions)
 
-Installing font:
+### Installing font
 
-- Windows, Mac: 
-  - double-click font file, click “Install font”
-- Linux: 
-  - the same
-  - if double-clicking doesn’t work, see [this page](https://github.com/tonsky/FiraCode/wiki/Linux-instructions)
+Windows, Mac: 
+- double-click font file, click “Install font”
+
+Linux: 
+- the same
+- if double-clicking doesn’t work, see [this page](https://github.com/tonsky/FiraCode/wiki/Linux-instructions)
