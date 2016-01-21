@@ -1,3 +1,10 @@
+## Installation
+
+`CTRL ,` to open 'Settings', 'Settings' in left-tab, scroll to 'Editor Settings', then quote `"Fira Code"`.
+![quoted font name](https://cloud.githubusercontent.com/assets/1308419/12472464/b0dae1da-bfc5-11e5-9047-6d1bfd98c220.gif)
+
+## Ligatures
+
 To enable ligatures, Menu → Open your stylesheet and add `text-rendering` to `atom-text-editor`:
 
 ```
