@@ -28,7 +28,9 @@ Put this lisp in your `.emacs` (thanks [Sean Farley](https://github.com/seanfarl
                         `([,(cdr char-regexp) 0 font-shape-gstring]))))
 ```
 
-Note! If you get `error in process filter: Attempt to shape unibyte text`, check out [this issue](https://github.com/tonsky/FiraCode/issues/42)
+Note! If you get `error in process filter: Attempt to shape unibyte text`, check out [this issue](https://github.com/tonsky/FiraCode/issues/42). [Emacs Cider](https://github.com/clojure-emacs/cider) users may avoid this issue by commenting the following line from the above config:
+
+    ;; (46 . ".\\(?:\\(?:\\.[.<]\\)\\|[.=]\\)")
 
 If you're using the latest [railwaycat Mac port](https://github.com/railwaycat/homebrew-emacsmacport) of Emacs, you can instead use:
 
