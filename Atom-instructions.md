@@ -1,7 +1,6 @@
 ## Installation
 
-`CTRL ,` to open 'Settings', 'Settings' in left-tab, scroll to 'Editor Settings', then quote `"Fira Code"`.
-![quoted font name](https://cloud.githubusercontent.com/assets/1308419/12472464/b0dae1da-bfc5-11e5-9047-6d1bfd98c220.gif)
+To change your font to Fira Code, open Atom's settings (`⌃,`), make sure the "Settings" tab is selected, and scroll down to "Editor Settings". In the "Font Family" field, enter `FiraCode`. If you wish to specify a font weight, you can add it following a hyphen (e.g. `FiraCode-Light`).
 
 ## Ligatures
 
