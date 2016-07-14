@@ -11,9 +11,15 @@
 
 ### Installing font
 
-Windows, Mac: 
+Windows: 
+
 - double-click font file, click “Install font”
 
+Mac:
+
+- double-click font file, click “Install font”
+- or use [brew](http://brew.sh) and [cask](https://caskroom.github.io): `brew cask install font-fira-code` (not officially supported, might install outdated version)
+
 Linux: 
-- the same
+- double-click font file, click “Install font”
 - if double-clicking doesn’t work, see [this page](https://github.com/tonsky/FiraCode/wiki/Linux-instructions)
