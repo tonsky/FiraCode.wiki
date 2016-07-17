@@ -1,3 +1,9 @@
+### Version 2016.2 and later
+
+Proper support for ligatures was added in 2016.2 (incl. font compatibility & better performance). Enable in `Settings` → `Editor` → `Font` → `Enable Font Ligatures`
+
+### Prior to 2016.2
+
 This should work for **Fira Code 1.102** and IntelliJ products **v. 15** and later (IDEA, PhpStorm, PyCharm, RubyMine, WebStorm, AppCode, CLion, DataGrip):
 
 - Create `idea.properties` file (see [how and where](https://www.jetbrains.com/idea/help/file-idea-properties.html))
