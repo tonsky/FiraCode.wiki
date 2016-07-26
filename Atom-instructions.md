@@ -5,6 +5,7 @@ To change your font to Fira Code, open Atom's settings (``), make sure the "Sett
 ## Ligatures
 
 To enable ligatures, `Menu → Stylesheet...`
+
 ![](https://i.imgur.com/sulSOtK.png)
 
 and add `text-rendering` to `atom-text-editor`:
