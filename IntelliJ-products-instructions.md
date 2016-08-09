@@ -1,6 +1,6 @@
 ### Version 2016.2 and later
 
-Proper support for ligatures was added in 2016.2 (incl. font compatibility & better performance). Enable in `Settings` → `Editor` → `Colors & Fonts` → `Enable Font Ligatures`
+Proper support for ligatures was added in 2016.2 (incl. font compatibility & better performance). Enable in `Settings` → `Editor` → `Colors & Fonts` → `Font` → `Enable Font Ligatures`
 
 ### Prior to 2016.2
 
