@@ -17,7 +17,7 @@ Windows:
 
 Mac:
 
-- in the ttf folder, double-click each font file, click “Install font”
+- in the ttf folder, select all font files, click “Install font”
 - or use [brew](http://brew.sh) and [cask](https://caskroom.github.io): `brew cask install font-fira-code` (not officially supported, might install outdated version)
 
 Linux: 
