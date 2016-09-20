@@ -9,6 +9,8 @@
 - [RStudio](https://github.com/tonsky/FiraCode/wiki/RStudio-instructions)
 - [LightTable](https://github.com/tonsky/FiraCode/wiki/LightTable-instructions)
 
+For other editors it must be enough to simply select Fira Code as your font of choice. [Full list of supported editors](https://github.com/tonsky/FiraCode#editor-support)
+
 ### Installing font
 
 Windows: 
