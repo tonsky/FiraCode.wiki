@@ -1,7 +1,7 @@
 ### How to enable ligatures
 
 - [Atom](https://github.com/tonsky/FiraCode/wiki/Atom-instructions)
-- [Jetbrain's products](https://github.com/tonsky/FiraCode/wiki/Intellij-products-instructions) (IntelliJ, etc)
+- [Jetbrains' products](https://github.com/tonsky/FiraCode/wiki/Intellij-products-instructions) (IntelliJ, etc)
 - [Emacs](https://github.com/tonsky/FiraCode/wiki/Setting-up-Emacs)
 - [MacVim](https://github.com/tonsky/FiraCode/wiki/MacVim-instructions)
 - [VS Code](https://github.com/tonsky/FiraCode/wiki/VS-Code-Instructions)
