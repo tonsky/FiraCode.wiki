@@ -15,7 +15,7 @@ For other editors it must be enough to simply select Fira Code as your font of c
 
 Windows: 
 
-- in the ttf folder, double-click each font file, click “Install font”
+- in the ttf folder, double-click each font file, click “Install font”; to install all at once, select all files, right-click, and choose “Install”
 
 Mac:
 
