@@ -8,5 +8,5 @@ To open `settings.json`, from the `File` menu choose `Preferences`, `User Settin
 ```json
     "editor.fontFamily": "Fira Code",
     "editor.fontSize": 14,
-    "editor.fontLigatures": true,
+    "editor.fontLigatures": true
 ```
