@@ -2,6 +2,8 @@
 
 Proper support for ligatures was added in 2016.2 (incl. font compatibility & better performance). Enable in `Settings` → `Editor` → `Colors & Fonts` → `Font` → `Enable Font Ligatures`
 
+NOTE that since 2016.3 IntelliJ products come with Fira Code bundled with the editor itself. If you want latest version of Fira Code, install it separately & restart your editor.
+
 ### Corrupted text on Windows
 
 If you see something like that
