@@ -18,7 +18,7 @@ Issue: https://youtrack.jetbrains.com/issue/IDEA-159901
 
 This should work for **Fira Code 1.102** and IntelliJ products **v. 15** and later (IDEA, PhpStorm, PyCharm, RubyMine, WebStorm, AppCode, CLion, DataGrip):
 
-- Create `idea.properties` file (see [how and where](https://www.jetbrains.com/idea/help/file-idea-properties.html))
+- Create `idea.properties` file in the configuration directory of your IDE (see [where you can locate your configuration directory for your product](https://intellij-support.jetbrains.com/hc/en-us/articles/206544519))
 - Add this:
 ```
 editor.enable.optional.ligatures=true
