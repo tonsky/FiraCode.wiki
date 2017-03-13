@@ -6,7 +6,7 @@ Add `"editor.fontLigatures": true` to `settings.json`:
 
 To open `settings.json`, from the `File` menu choose `Preferences`, `User Settings`. Then paste this:
 ```json
-    "editor.fontFamily": "Fira Code",
+    "editor.fontFamily": "'Fira Code'",
     "editor.fontSize": 14,
     "editor.fontLigatures": true
 ```
