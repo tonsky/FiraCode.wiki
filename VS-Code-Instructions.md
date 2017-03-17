@@ -10,3 +10,10 @@ To open `settings.json`, from the `File` menu choose `Preferences`, `User Settin
     "editor.fontSize": 14,
     "editor.fontLigatures": true
 ```
+
+If this doesn't work for you, wrap the "Fira Code" section with additional apostrophes like so:
+```json
+    "editor.fontFamily": "'Fira Code'",
+    "editor.fontSize": 14,
+    "editor.fontLigatures": true
+```
