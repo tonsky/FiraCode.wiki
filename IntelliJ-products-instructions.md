@@ -1,6 +1,8 @@
 ### Version 2016.2 and later
 
-Proper support for ligatures was added in 2016.2 (incl. font compatibility & better performance). Enable in `Settings` → `Editor` → `Colors & Fonts` → `Font` → `Enable Font Ligatures`
+Proper support for ligatures was added in 2016.2 (incl. font compatibility & better performance).
+- Enable in `Settings` → `Editor` → `Colors & Fonts` → `Font` → `Enable Font Ligatures`
+- Select `Fira Code` as "Primary font" under `Settings` → `Editor` → `Colors & Fonts` → `Font` → `Editor Font`
 
 NOTE that since 2016.3 IntelliJ products come with Fira Code bundled with the editor itself. If you want latest version of Fira Code, install it separately & restart your editor.
 
