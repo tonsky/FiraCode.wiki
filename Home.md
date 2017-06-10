@@ -32,7 +32,7 @@ Linux:
 
 #### 1. Make sure the font your editor displays is actually Fira Code
 
-Easiest way to do that is to type `@&r` and compare them with the reference image:
+Easiest way is to compare the shape of `@` `&` and `r` with the reference image:
 
 ![](https://user-images.githubusercontent.com/285292/26971424-c609be76-4d15-11e7-8684-23e7b1c08929.png)
 
@@ -40,13 +40,15 @@ Issues: [#393](https://github.com/tonsky/FiraCode/issues/393) [#373](https://git
 
 #### 2. Make sure you’ve enabled ligatures in your editor
 
-Consult this wiki (see above) for instruction on how to do that.
+Consult this wiki (see above ↑) for instruction on how to do that.
 
 Issues: [#291](https://github.com/tonsky/FiraCode/issues/291)
 
 #### 3. Make sure you’re on the latest version of Fira Code
 
 Consult [CHANGELOG](https://github.com/tonsky/FiraCode/blob/master/CHANGELOG.md) to see when it was last updated.
+
+#### 4. Check the list of known issues below ↓
 
 ### Known issues
 
