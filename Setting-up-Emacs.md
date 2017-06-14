@@ -181,3 +181,10 @@ None of the above worked for me for emacs 24.5.1 on Debian Linux. So, after @sie
 (add-hook 'prog-mode-hook
           #'add-fira-code-symbol-keywords)
 ```
+
+On some systems, `==` will appear incorrectly as a blank space in certain modes unless you add the following lines to your init file:
+
+```elisp
+(set-language-environment "UTF-8")
+(set-default-coding-systems 'utf-8)
+```
