@@ -3,6 +3,7 @@
 You need to explicitly enable ligatures support in following editors:
 
 - [Atom](https://github.com/tonsky/FiraCode/wiki/Atom-instructions)
+- [Brackets](https://github.com/tonsky/FiraCode/wiki/Brackets-Instructions/)
 - [Jetbrains' products](https://github.com/tonsky/FiraCode/wiki/Intellij-products-instructions) (IntelliJ, etc)
 - [Emacs](https://github.com/tonsky/FiraCode/wiki/Setting-up-Emacs)
 - [MacVim](https://github.com/tonsky/FiraCode/wiki/MacVim-instructions)
