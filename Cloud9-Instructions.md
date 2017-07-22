@@ -22,4 +22,4 @@ In a workspace:
 ```
 4. Back in **Preferences** tab, click on **User Settings**, then click on **Code Editor (Ace)**
 5. In **Font Family** field, enter **_Fira Code_**
-6. Optionally, under **Preferences** > **User Settings**, click on **Terminal**, in **Font Family** field, enter **_Fira Code_** (if you'd like Fira Code in C9 terminal).
+6. Optionally, repeat step 5 for **Preferences** > **User Settings** > **Terminal**, if you want Fira Code font in C9 terminal.
