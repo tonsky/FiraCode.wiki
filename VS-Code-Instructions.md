@@ -4,7 +4,7 @@ Add `"editor.fontLigatures": true` to `settings.json`:
 
 
 
-To open `settings.json`, from the `File` menu choose `Preferences`, `Settings` or use keyboard shortcut <kbd>Ctrl</kbd>+<kbd>,</kbd>. Then paste this:
+To open `settings.json`, from the `File` menu choose `Preferences`, `Settings` or use keyboard shortcut <kbd>Ctrl</kbd>+<kbd>,</kbd>. Then paste the following lines and restart VS code:
 ```json
     "editor.fontFamily": "Fira Code",
     "editor.fontSize": 14,
