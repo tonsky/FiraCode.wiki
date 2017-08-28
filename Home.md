@@ -3,6 +3,7 @@
 Windows: 
 
 - in the ttf folder, double-click each font file, click “Install font”; to install all at once, select all files, right-click, and choose “Install”
+- or use [chocolatey](https://chocolatey.org): `choco install firacode`
 
 Mac:
 
