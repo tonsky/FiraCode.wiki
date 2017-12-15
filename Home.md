@@ -38,7 +38,7 @@ You need to explicitly enable ligatures support in following editors:
 - [Brackets](https://github.com/tonsky/FiraCode/wiki/Brackets-Instructions/)
 - [Cloud9](https://github.com/tonsky/FiraCode/wiki/cloud9-instructions)
 - [Jetbrains' products](https://github.com/tonsky/FiraCode/wiki/Intellij-products-instructions) (IntelliJ, etc)
-- [Emacs](https://github.com/tonsky/FiraCode/wiki/Setting-up-Emacs)
+- [Emacs](https://github.com/tonsky/FiraCode/wiki/Emacs-instructions)
 - [MacVim](https://github.com/tonsky/FiraCode/wiki/MacVim-instructions)
 - [VS Code](https://github.com/tonsky/FiraCode/wiki/VS-Code-Instructions)
 - [BBEdit](https://github.com/tonsky/FiraCode/wiki/BBEdit-instructions)
