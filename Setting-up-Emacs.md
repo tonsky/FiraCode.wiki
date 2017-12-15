@@ -188,3 +188,7 @@ On some systems, `==` will appear incorrectly as a blank space in certain modes 
 (set-language-environment "UTF-8")
 (set-default-coding-systems 'utf-8)
 ```
+
+# Alternative instruction
+
+https://github.com/Profpatsch/blog/blob/master/posts/ligature-emulation-in-emacs/post.md#appendix-b-update-1-firacode-integration
