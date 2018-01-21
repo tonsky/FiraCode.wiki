@@ -10,7 +10,11 @@ Windows:
 
 Mac:
 
-- in the ttf folder, select all font files, click “Install font”
+In the downloaded TTF folder:
+
+1. Select all font files
+1. Right click and select `Open` (alternatively Open With __Font Book__)
+1. Select "Install Font"
 
 *or*
 
