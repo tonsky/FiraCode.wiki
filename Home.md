@@ -13,7 +13,7 @@ Mac:
 In the downloaded TTF folder:
 
 1. Select all font files
-1. Right click and select `Open` (alternatively Open With __Font Book__)
+1. Right click and select `Open` (alternatively `Open With Font Book`)
 1. Select "Install Font"
 
 *or*
