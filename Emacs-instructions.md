@@ -39,10 +39,7 @@ Note! If you get `error in process filter: Attempt to shape unibyte text`, check
 ;; (46 . ".\\(?:\\(?:\\.[.<]\\)\\|[.=-]\\)")
 ```
 
-If you are using `projectile-ag` you might also face `error in process filter: Attempt to shape unibyte text`. To avoid this comment the following line from the above script:
-```elisp
-;; (94 . ".\\(?:=\\)")
-```
+If you are using `projectile-ag` and having the error `error in process filter: Attempt to shape unibyte text` you might want to change the font face of `helm-match`
 
 If you're using the latest [railwaycat Mac port](https://github.com/railwaycat/homebrew-emacsmacport) of Emacs, you can instead use:
 
