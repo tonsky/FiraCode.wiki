@@ -39,14 +39,12 @@ Note! If you get `error in process filter: Attempt to shape unibyte text`, check
 ;; (46 . ".\\(?:\\(?:\\.[.<]\\)\\|[.=-]\\)")
 ```
 
-If you are using `projectile-ag` and having the error `error in process filter: Attempt to shape unibyte text` you might want to change the font face for your minibuffer.
+If you are having problems with helm you can disable ligatures in helm:
 
 ```elisp
-      (defun my-minibuffer-setup ()
-       (set (make-local-variable 'face-remapping-alist)
-          '((default :family "Menlo"))))
-
-     (add-hook 'minibuffer-setup-hook 'my-minibuffer-setup)
+   (add-hook 'helm-major-mode-hook
+          (lambda ()
+            (setq auto-composition-mode nil)))
 
 ```
 
