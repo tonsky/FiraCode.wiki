@@ -34,6 +34,14 @@ Linux:
 - In the ttf folder double-click each font file and click “Install font”; see [“Manual Installation”](https://github.com/tonsky/FiraCode/wiki/Linux-instructions#manual-installation) if double-clicking doesn't work
 
 
+FreeBSD:
+
+- Using pkg(8): `pkg install firacode`
+
+*or*
+
+- Using ports: `cd /usr/ports/x11-fonts/firacode && make install clean`
+
 ### How to enable ligatures
 
 You need to explicitly enable ligatures support in following editors:
