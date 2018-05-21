@@ -55,7 +55,7 @@ You need to explicitly enable ligatures support in following editors:
 - [VS Code](https://github.com/tonsky/FiraCode/wiki/VS-Code-Instructions)
 - [BBEdit](https://github.com/tonsky/FiraCode/wiki/BBEdit-instructions)
 - [LightTable](https://github.com/tonsky/FiraCode/wiki/LightTable-instructions)
-- [Sublimetext](https://github.com/tonsky/FiraCode/wiki/Sublimetext-Instruction)
+- [Sublimetext](https://github.com/tonsky/FiraCode/wiki/Sublimetext-Instructions)
 
 For other editors it must be enough to simply select Fira Code as your font of choice. [Full list of supported editors](https://github.com/tonsky/FiraCode#editor-support)
 
