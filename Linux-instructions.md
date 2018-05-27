@@ -9,6 +9,12 @@
 
 Several variants of Fira Code package is available in the AUR: [otf-fira-code](https://aur.archlinux.org/packages/otf-fira-code/), [ttf-fira-code](https://aur.archlinux.org/packages/ttf-fira-code/), [otf-fira-code-git](https://aur.archlinux.org/packages/otf-fira-code-git/).
 
+### Gentoo
+
+```bash
+emerge -av media-fonts/fira-code
+```
+
 ## Manual Installation
 
 With most desktop-oriented distributions, double-clicking each font file in the ttf folder and selecting “Install font” should be enough. If it isn’t, try this:
