@@ -7,6 +7,11 @@
 
 ### Arch Linux
 
+FiraCode is now in official Arch Linux community repository!
+
+```bash
+$ sudo pacman -S otf-fira-code ttf-fira-code
+```
 Several variants of Fira Code package is available in the AUR: [otf-fira-code](https://aur.archlinux.org/packages/otf-fira-code/), [ttf-fira-code](https://aur.archlinux.org/packages/ttf-fira-code/), [otf-fira-code-git](https://aur.archlinux.org/packages/otf-fira-code-git/).
 
 ### Gentoo
