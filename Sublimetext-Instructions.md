@@ -12,4 +12,4 @@
 ```
 
 # Antialias
-In you want enable antialias, add in font_options: `"gray_antialias"`
+If you want enable antialias, add in font_options: `"gray_antialias"`
