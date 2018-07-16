@@ -20,7 +20,7 @@ emerge -av media-fonts/fira-code
 With most desktop-oriented distributions, double-clicking each font file in the ttf folder and selecting “Install font” should be enough. If it isn’t, create and run download_and_install.sh script:
 
 ```bash
-#!/bin/bash
+#!/usr/bin/env bash
 
 fonts_dir="${HOME}/.local/share/fonts"
 if [ ! -d ${fonts_dir} ]; then
