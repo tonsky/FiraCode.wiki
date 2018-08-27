@@ -20,7 +20,7 @@ A [Fedora copr](https://copr.fedorainfracloud.org/coprs/evana/fira-code-fonts/) 
 
 To install, perform the following commands:
 ```
-dnf enable copr evana/fira-code-fonts
+dnf copr enable evana/fira-code-fonts
 dnf install fira-code-fonts
 ```
 
