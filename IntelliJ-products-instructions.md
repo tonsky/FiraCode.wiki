@@ -2,6 +2,9 @@
 
 - Enable in `Settings` → `Editor` → `Font` → `Enable Font Ligatures`
 - Select `Fira Code` as "Primary font" under `Settings` → `Editor` → `Font`
+Additionally, if a Color Scheme is selected: 
+- Enable in `Settings` → `Editor` → `Color Scheme` → `Color Scheme Font` → `Enable Font Ligatures`
+- Select `Fira Code` as "Primary font" under `Settings` → `Editor` → `Color Scheme` → `Color Scheme Font`
 
 ### Version 2018.1
 
