@@ -48,7 +48,7 @@ If you are having problems with helm you can disable ligatures in helm:
 
 ```
 
-If you're using the latest [railwaycat Mac port](https://github.com/railwaycat/homebrew-emacsmacport) of Emacs, you can instead use:
+If you're using the latest [Mac port](https://bitbucket.org/mituharu/emacs-mac) of Emacs (by Mitsuharu Yamamoto), you can instead use:
 
 ```elisp
 (mac-auto-operator-composition-mode)
