@@ -7,7 +7,7 @@
 
 ### Arch Linux
 
-Fira Code package is now available in the official repository: [otf-fira-code](https://www.archlinux.org/packages/community/any/otf-fira-code/).
+Fira Code package is available in the official repository: [otf-fira-code](https://www.archlinux.org/packages/community/any/otf-fira-code/).
 
 Variant of Fira Code package is available in the AUR: [otf-fira-code-git](https://aur.archlinux.org/packages/otf-fira-code-git/).
 
