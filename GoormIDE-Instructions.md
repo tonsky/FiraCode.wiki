@@ -1,8 +1,8 @@
 [goormIDE](https://ide.goorm.io) is full IDE  in the browser. 
-- muti-language support
-- linux-based container via the fully-featured web-based terminal
-- port forwarding, custom url
-- real-time collaboration and chat, share link
+- Muti-language support
+- Linux-based container via the fully-featured web-based terminal
+- Port forwarding, custom url
+- Real-time collaboration and chat, share link
 - Git/Subversion support
 - There are many more features
 
