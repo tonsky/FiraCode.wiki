@@ -47,15 +47,16 @@ FreeBSD:
 You need to explicitly enable ligatures support in following editors:
 
 - [Atom](https://github.com/tonsky/FiraCode/wiki/Atom-instructions)
+- [BBEdit](https://github.com/tonsky/FiraCode/wiki/BBEdit-instructions)
 - [Brackets](https://github.com/tonsky/FiraCode/wiki/Brackets-Instructions/)
 - [Cloud9](https://github.com/tonsky/FiraCode/wiki/cloud9-instructions)
-- [Jetbrains' products](https://github.com/tonsky/FiraCode/wiki/Intellij-products-instructions) (IntelliJ, etc)
 - [Emacs](https://github.com/tonsky/FiraCode/wiki/Emacs-instructions)
-- [MacVim](https://github.com/tonsky/FiraCode/wiki/MacVim-instructions)
-- [VS Code](https://github.com/tonsky/FiraCode/wiki/VS-Code-Instructions)
-- [BBEdit](https://github.com/tonsky/FiraCode/wiki/BBEdit-instructions)
+- [Jetbrains' products](https://github.com/tonsky/FiraCode/wiki/Intellij-products-instructions) (IntelliJ, etc)
+- [LaTeX](https://github.com/tonsky/FiraCode/wiki/LaTeX-instructions)
 - [LightTable](https://github.com/tonsky/FiraCode/wiki/LightTable-instructions)
+- [MacVim](https://github.com/tonsky/FiraCode/wiki/MacVim-instructions)
 - [Sublimetext](https://github.com/tonsky/FiraCode/wiki/Sublimetext-Instructions)
+- [VS Code](https://github.com/tonsky/FiraCode/wiki/VS-Code-Instructions)
 
 For other editors it must be enough to simply select Fira Code as your font of choice. [Full list of supported editors](https://github.com/tonsky/FiraCode#editor-support)
 
