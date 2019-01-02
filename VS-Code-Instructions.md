@@ -6,7 +6,7 @@ To enable FiraCode in the settings editor expand the "Text Editor" settings unde
 
 ## Manually Editing settings.json
 
-Visual Code allows you to also edit the underlying `settings.json` config file.  First open the settings editor as described above, then click the "three dots" icon to to the right and select "Open settings.json" from the popup menu.
+Visual Studio Code allows you to also edit the underlying `settings.json` config file.  First open the settings editor as described above, then click the "three dots" icon to to the right and select "Open settings.json" from the popup menu.
 
 Then paste the following lines and save the file.
 ```json
