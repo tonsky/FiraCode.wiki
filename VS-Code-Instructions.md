@@ -30,4 +30,7 @@ To achieve different weights add one of the following (verified on Mac):
     "editor.fontWeight": "600" // Bold
 ```
 
-To use Retina weight, change Font name to `FiraCode-Retina` (exactly that, no spaces).
+To use Retina weight, change Font name to `FiraCode-Retina` (exactly that, no spaces):
+```json
+    "editor.fontFamily": "FiraCode-Retina",
+```
