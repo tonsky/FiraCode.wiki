@@ -35,7 +35,7 @@ To use Retina weight, change Font name to `FiraCode-Retina` (if macOS, exactly t
     "editor.fontFamily": "FiraCode-Retina",
 ```
 
-or 'Fira Code Retina' if Windows:
+or 'Fira Code Retina' if Windows or Linux:
 
 ```json
     "editor.fontFamily": "Fira Code Retina",
