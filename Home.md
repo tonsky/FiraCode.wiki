@@ -22,7 +22,7 @@ In the downloaded TTF folder:
 
   *Not officially supported, might install outdated version*
   ```bash
-  brew tap caskroom/fonts
+  brew tap homebrew/cask-fonts
   brew cask install font-fira-code
   ```
 
