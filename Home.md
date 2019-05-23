@@ -49,6 +49,7 @@ You need to explicitly enable ligatures support in following editors:
 - [Atom](https://github.com/tonsky/FiraCode/wiki/Atom-instructions)
 - [BBEdit](https://github.com/tonsky/FiraCode/wiki/BBEdit-instructions)
 - [Brackets](https://github.com/tonsky/FiraCode/wiki/Brackets-Instructions/)
+- [ChromeOS](https://github.com/tonsky/FiraCode/wiki/ChromeOS-Terminal)
 - [Cloud9](https://github.com/tonsky/FiraCode/wiki/cloud9-instructions)
 - [Emacs](https://github.com/tonsky/FiraCode/wiki/Emacs-instructions)
 - [Jetbrains' products](https://github.com/tonsky/FiraCode/wiki/Intellij-products-instructions) (IntelliJ, etc)
