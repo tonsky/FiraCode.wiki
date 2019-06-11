@@ -2,7 +2,7 @@
 
 To open the settings editor, first from the `File` menu choose `Preferences`, `Settings` or use keyboard shortcut <kbd>Ctrl</kbd>+<kbd>,</kbd> (<kbd>Cmd</kbd>+<kbd>,</kbd> on Mac).
 
-To enable FiraCode in the settings editor expand the "Text Editor" settings under "Commonly Used" and then click on "Font".  In the "Font Family" input box type `Fira Code`, replacing any content.  Tick the radio box "Enabled/Disables font ligatures" under "Font Ligatures" to enable the special ligatures.
+To enable FiraCode in the settings editor, under "Commonly Used", expand the "Text Editor" settings and then click on "Font".  In the "Font Family" input box type `Fira Code`, replacing any content.  Tick the radio box "Enabled/Disables font ligatures" under "Font Ligatures" to enable the special ligatures.
 
 ## Manually Editing settings.json
 
