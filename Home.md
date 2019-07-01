@@ -8,6 +8,8 @@ Windows:
 
 - Use [chocolatey](https://chocolatey.org): `choco install firacode`
 
+- Use [scoop](https://github.com/lukesampson/scoop): `scoop install FiraCode`
+
 Mac:
 
 In the downloaded TTF folder:
