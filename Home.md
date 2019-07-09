@@ -8,7 +8,13 @@ Windows:
 
 - Use [chocolatey](https://chocolatey.org): `choco install firacode`
 
-- Use [scoop](https://github.com/lukesampson/scoop): `scoop install FiraCode`
+- Use [scoop](https://github.com/lukesampson/scoop):
+
+  *Run as administrator*
+  ```
+  scoop bucket add nerd-fonts
+  scoop install FiraCode
+  ```
 
 Mac:
 
