@@ -96,6 +96,8 @@ Some Unicode characters are not in Fira Code. You can start by checking [Fira Mo
 
 If character is missing, you’ll see glyphs from a fallback font chosen by your system, which might have drastically different look and metrics. Create an issue and I’ll try to add it to the Fira Code in the next version.
 
+Issues: [#812](https://github.com/tonsky/FiraCode/issues/812), [#811](https://github.com/tonsky/FiraCode/issues/811), [#800](https://github.com/tonsky/FiraCode/issues/800), [#796](https://github.com/tonsky/FiraCode/issues/796)
+
 #### 5. Check the list of known issues below ↓
 
 ### Known issues
