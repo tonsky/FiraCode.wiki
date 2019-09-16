@@ -1,4 +1,4 @@
-**[[Home]]**<br>
+**[[Install/enable]]**<br>
 **[[Troubleshooting]]**<br>
 **[[Stylistic sets|How to enable stylistic sets]]**
 
