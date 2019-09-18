@@ -1,14 +1,8 @@
-[goormIDE](https://ide.goorm.io) is full IDE  in the browser. 
-- Muti-language support
-- Linux-based container via the fully-featured web-based terminal
-- Port forwarding, custom url
-- Real-time collaboration and chat, share link
-- Git/Subversion support
-- There are many more features
+## Installing
 
-(free tier includes 1GB RAM and 10GB Storage per container, 5 Container slot)
+Make sure you [install the font](https://github.com/tonsky/FiraCode/wiki/Installing).
 
----
+## Enabling
 
 In a workspace:
 
