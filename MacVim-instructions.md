@@ -1,3 +1,9 @@
+## Installing
+
+Make sure you [install the font](https://github.com/tonsky/FiraCode/wiki/Installing).
+
+## Enabling
+
 Add this to `~/.gvimrc`:
 
 ```
