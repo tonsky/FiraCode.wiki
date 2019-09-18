@@ -1,7 +1,3 @@
-## Installing
-
-Make sure you [install the font](https://github.com/tonsky/FiraCode/wiki/Installing).
-
 ## Enabling
 
 In a workspace:
