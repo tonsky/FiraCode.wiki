@@ -1,3 +1,7 @@
+## Installing
+
+Make sure you [install the font](https://github.com/tonsky/FiraCode/wiki/Installing).
+
 ## Using the Settings Editor
 
 To open the settings editor, first from the `File` menu choose `Preferences`, `Settings` or use keyboard shortcut <kbd>Ctrl</kbd>+<kbd>,</kbd> (<kbd>Cmd</kbd>+<kbd>,</kbd> on Mac).
