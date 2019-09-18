@@ -1,4 +1,8 @@
-Install FiraCode using [these instructions](https://github.com/tonsky/FiraCode/wiki#installing-font).
+## Installing
+
+Make sure you [install the font](https://github.com/tonsky/FiraCode/wiki/Installing).
+
+## Enabling
 
 Launch Visual Studio (2015 or later).
 
