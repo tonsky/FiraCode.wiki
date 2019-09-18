@@ -1,3 +1,9 @@
+## Installing
+
+Make sure you [install the font](https://github.com/tonsky/FiraCode/wiki/Installing).
+
+## Enabling
+
 There are a few options when it comes down to using ligatures in
 Emacs. They are listed in order of preferred to less-preferred. Pick one!
 
