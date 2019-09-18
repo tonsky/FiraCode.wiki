@@ -1,5 +1,11 @@
 **Only supported version is v. 11**
 
+## Installing
+
+Make sure you [install the font](https://github.com/tonsky/FiraCode/wiki/Installing).
+
+## Enabling
+
 Run in your terminal:
 
 ```shell
