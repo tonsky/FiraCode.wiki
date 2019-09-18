@@ -1,6 +1,6 @@
 ## Make sure you actually installed Fira Code 
 
-See https://github.com/tonsky/FiraCode/wiki
+See [Installing](https://github.com/tonsky/FiraCode/wiki/Installing)
 
 ## Make sure the font your editor displays is actually Fira Code
 
