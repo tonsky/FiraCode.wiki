@@ -31,6 +31,12 @@ dnf install fira-code-fonts
 Fira Code package is available in the official repository: `font-firacode-ttf` and `font-firacode-otf`.  
 They can be installed by running: `sudo eopkg install font-firacode-ttf font-firacode-otf`
 
+### Void linux
+
+```bash
+xbps-install font-firacode
+```
+
 ## Manual Installation
 
 With most desktop-oriented distributions, double-clicking each font file in the ttf folder and selecting “Install font” should be enough. If it isn’t, create and run download_and_install.sh script:
