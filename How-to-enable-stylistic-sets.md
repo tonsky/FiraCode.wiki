@@ -36,6 +36,10 @@ In a recent patch of VS Code ([microsoft/vscode#82153](https://github.com/micros
 ```
 in `settings.json` without hacking the editor's CSS. It is not clear that this feature will be merged into any future releases of VS Code.
 
+# VS Code (soon)
+
+https://github.com/microsoft/vscode/issues/10435#issuecomment-545513026
+
 # CSS
 
 ```css
