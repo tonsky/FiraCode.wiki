@@ -20,7 +20,7 @@ In the terminal:
     font-family: 'Fira Code';
 }
 ```
-4. Restart your terminals
+4. There is no step 4!
 
 - Note, there is a bug where you need to push `ctrl-0` to get the cursor to input text at the right place.  The following settings fix that bug, but the cursor is still in the wrong place:
 ```
