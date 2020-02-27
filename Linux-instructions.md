@@ -18,11 +18,12 @@ emerge -av media-fonts/fira-code
 ```
 
 ### Fedora
-A [Fedora copr](https://copr.fedorainfracloud.org/coprs/evana/fira-code-fonts/) repository is available. Package sources are available on [Gitlab](https://gitlab.com/evana11/fira-code-fonts-fedora).
 
-To install, perform the following commands:
+
+Fira Code package is available in the official repository.
+
+To install, perform the following command:
 ```
-dnf copr enable evana/fira-code-fonts
 dnf install fira-code-fonts
 ```
 
