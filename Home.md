@@ -12,11 +12,11 @@ You need to explicitly enable ligatures support in following editors:
 - [ChromeOS](https://github.com/tonsky/FiraCode/wiki/ChromeOS-Terminal)
 - [Cloud9](https://github.com/tonsky/FiraCode/wiki/cloud9-instructions)
 - [Emacs](https://github.com/tonsky/FiraCode/wiki/Emacs-instructions)
-- [Jetbrains' products](https://github.com/tonsky/FiraCode/wiki/Intellij-products-instructions) (IntelliJ, etc)
+- [JetBrains' products](https://github.com/tonsky/FiraCode/wiki/Intellij-products-instructions) (IntelliJ, etc)
 - [LaTeX](https://github.com/tonsky/FiraCode/wiki/LaTeX-instructions)
 - [LightTable](https://github.com/tonsky/FiraCode/wiki/LightTable-instructions)
 - [MacVim](https://github.com/tonsky/FiraCode/wiki/MacVim-instructions)
-- [Sublimetext](https://github.com/tonsky/FiraCode/wiki/Sublimetext-Instructions)
+- [Sublime Text](https://github.com/tonsky/FiraCode/wiki/Sublimetext-Instructions)
 - [VS Code](https://github.com/tonsky/FiraCode/wiki/VS-Code-Instructions)
 
 For other editors it must be enough to simply select Fira Code as your font of choice. [Full list of supported editors](https://github.com/tonsky/FiraCode#editor-support)
