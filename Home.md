@@ -1,3 +1,5 @@
+!Anyone can edit this page!
+
 ### Installing font
 
 - [Install instructions](https://github.com/tonsky/FiraCode/wiki/Installing)
