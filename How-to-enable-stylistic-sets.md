@@ -21,10 +21,10 @@ atom-text-editor {
 Go to `Sublime Text` -> `Preferences` -> `Settings`, add:
 
 ```json
-"font_options": ["ss01", "ss02", "ss03", "ss04", "ss05", "ss06", "ss19", "ss20"]
+"font_options": ["ss01", "ss02", "ss03", "ss04", "ss05", "ss06", "ss07"]
 ```
 
-(for now Sublime Text [does not allow you to specify `zero` and `onum` features](https://github.com/SublimeTextIssues/Core/issues/2302), but they are repeated as `ss19` and `ss20`.
+For now Sublime Text [does not allow you to specify `zero` and `onum` features](https://github.com/SublimeTextIssues/Core/issues/2302).
 
 # VS Code
 
