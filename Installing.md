@@ -46,5 +46,5 @@ In the [downloaded TTF folder](https://github.com/tonsky/FiraCode/tree/master/di
   *Run as administrator*
   ```
   scoop bucket add nerd-fonts
-  scoop install FiraCode
+  scoop install firacode
   ```
