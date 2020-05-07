@@ -44,3 +44,16 @@ or 'Fira Code Retina' if Windows or Linux:
 ```json
     "editor.fontFamily": "Fira Code Retina",
 ```
+
+### Stylistic sets
+
+Since version [1.40](https://code.visualstudio.com/updates/v1_40#_font-feature-settings), you can define in `settings.json`:
+```json
+"editor.fontLigatures": "'ss01', 'ss02', 'ss03', 'ss04', 'ss05', 'ss06', 'zero', 'onum'"
+```
+
+To avoid possible bugs, you must uninstall Fira Code 1.x before installing Fira Code 2+.
+
+### Useful extensions
+
+Disable ligatures in unwanted contexts https://marketplace.visualstudio.com/items?itemName=kshetline.ligatures-limited
