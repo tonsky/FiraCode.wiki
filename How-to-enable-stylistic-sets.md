@@ -2,7 +2,7 @@ Stylistic sets allow you to access additional, optional parts of the font on a p
 
 Fira Code v2 supports these stylistic sets:
 
-![](https://github.com/tonsky/FiraCode/raw/master/showcases/stylistic_sets.png)
+![](https://github.com/tonsky/FiraCode/raw/master/showcases/v3/stylistic_sets.png)
 
 You can enable stylistic sets **only if your editor supports it.**
 
