@@ -1,6 +1,6 @@
 Stylistic sets allow you to access additional, optional parts of the font on a per-feature basis. In Fira Code, they allow you to enable/disable alternative character variants.
 
-Fira Code v2 supports these stylistic sets:
+Fira Code v3 supports these stylistic sets:
 
 ![](https://github.com/tonsky/FiraCode/raw/master/showcases/v3/stylistic_sets.png)
 
