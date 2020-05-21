@@ -40,9 +40,7 @@ In the [downloaded TTF folder](https://github.com/tonsky/FiraCode/tree/master/di
 
 *or*
 
-- Use [chocolatey](https://chocolatey.org): `choco install firacode-ttf`
-
-_Note: chocolately will install Fira Code 3.1; the current version is 4_
+- Use [chocolatey](https://chocolatey.org): `choco install firacode`
 
 - Use [scoop](https://github.com/lukesampson/scoop):
 
