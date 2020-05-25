@@ -1,1 +1,1 @@
- if(1>=2){}
+`Fira Code` 👨‍💻 – **[Home](https://github.com/tonsky/FiraCode)** – [Wiki](https://github.com/tonsky/FiraCode/wiki) – [Issues](https://github.com/tonsky/FiraCode/issues) – [Suggestions](https://github.com/tonsky/FiraCode/issues?q=label%3Asuggestion+)
