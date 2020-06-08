@@ -40,7 +40,7 @@ In the [downloaded TTF folder](https://github.com/tonsky/FiraCode/tree/master/di
 
 *or*
 
-- Use [chocolatey](https://chocolatey.org): `choco install firacode`
+- Use [chocolatey](https://chocolatey.org): `choco install firacode-ttf`
 
 - Use [scoop](https://github.com/lukesampson/scoop):
 
