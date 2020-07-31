@@ -1,3 +1,9 @@
+### Version 2019.3 and later
+
+- Enable in `Settings` → `Editor` → `Font` → `Enable Font Ligatures`
+- Select `Fira Code` as "Font" under `Settings` → `Editor` → `Font`
+- [Optional extension to disable ligatures in unwanted contexts](https://plugins.jetbrains.com/plugin/14736-ligatures-limited/)
+
 ### Version 2018.2
 
 - Enable in `Settings` → `Editor` → `Font` → `Enable Font Ligatures`
