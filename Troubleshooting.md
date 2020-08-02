@@ -30,7 +30,7 @@ Issues: [#812](https://github.com/tonsky/FiraCode/issues/812), [#811](https://gi
 
 ## Font looks blurry/bad on Linux/Windows
 
-Make sure you installed TTF, not OTF files. Issues: [#798]https://github.com/tonsky/FiraCode/issues/798#issuecomment-579094899)
+Make sure you installed TTF, not OTF files. Issues: [#798](https://github.com/tonsky/FiraCode/issues/798#issuecomment-579094899)
 
 ## Hinting issues
 
