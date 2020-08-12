@@ -12,6 +12,7 @@ Launch the Options dialog by opening the "Tools" menu and selecting "Options".
 
 In the Options dialog, under the "Environment" category, you'll find "Fonts and Colors". Click on that. 
 ![](https://i.imgur.com/tt7riLI.png)
+
 You'll see a combo-box on the right hand side of the dialog labelled "Font". Select "Fira Code" from that combo-box. 
 ![](https://i.imgur.com/SfOD2hw.png)
 ![](https://i.imgur.com/tG0rE0K.png)
