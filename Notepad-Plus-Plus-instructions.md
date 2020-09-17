@@ -1,4 +1,4 @@
-## Installation
+## Installation on Notepad++
 
 Make sure you [install the font](https://github.com/tonsky/FiraCode/wiki/Installing).
 
