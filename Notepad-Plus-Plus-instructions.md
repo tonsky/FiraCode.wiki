@@ -31,5 +31,5 @@ You need to install **LuaScript** plugin:
 
 
 
-
+> Based on instructions provided in https://stegriff.co.uk/upblog/enable-ligatures-and-emoji-in-notepad-plus-plus/
 
