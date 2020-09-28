@@ -8,7 +8,7 @@ There are a few options when it comes down to using ligatures in
 Emacs. They are listed in order of preferred to less-preferred. Pick one!
 
 - [Using composition mode in Emacs Mac port](#using-composition-mode-in-emacs-mac-port)
-- [Using ligature.el](#using-ligature.el)
+- [Using ligature.el](#using-ligatureel)
 - [Using prettify-symbols](#using-prettify-symbols)
 - [Using composition char table](#using-composition-char-table)
 - [Using font-lock keywords](#using-font-lock-keywords)
