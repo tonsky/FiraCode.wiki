@@ -13,7 +13,7 @@ In the [downloaded TTF folder](https://github.com/tonsky/FiraCode/tree/master/di
   *Not officially supported, might install outdated version*
   ```bash
   brew tap homebrew/cask-fonts
-  brew cask install font-fira-code
+  brew install --cask font-fira-code
   ```
 
 ## Linux
