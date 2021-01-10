@@ -70,6 +70,7 @@ Then fetch the PS Name (the value between parenthesis) of the chosen font varian
 
 ``` shell
 $ kitty + list-fonts --psnames | grep "Fira Code Regular"
+    Fira Code Regular (FiraCode-Regular)
 ```
 
 Finally use the PS Name setting the following key in the `kitty.conf` file:
