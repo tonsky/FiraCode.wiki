@@ -40,6 +40,10 @@ In the [downloaded TTF folder](https://github.com/tonsky/FiraCode/tree/master/di
 
 *or*
 
+On Windows 10 open the System Settings, go to Fonts and drag and drop the the font files fro the ttf folder into the drop area indicated at the top of the dialog.
+
+*or*
+
 - Use [chocolatey](https://chocolatey.org): `choco install firacode`
 
 - Use [scoop](https://github.com/lukesampson/scoop):
