@@ -45,7 +45,7 @@ If you're using a modern version of emacs, you might have ligature support built
 (global-ligature-mode 't)
 ```
 
-This is generally the easiest solution, but can only be used on macOS.
+This is generally the easiest solution, ~~but can only be used on macOS~~. Also tested on Linux, it works. 
 
 ### Using prettify-symbols
 
