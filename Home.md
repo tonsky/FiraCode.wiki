@@ -1,7 +1,7 @@
 ### Installing font
 
 - [OS Install instructions](https://github.com/tonsky/FiraCode/wiki/Installing)
-- [MATLAB Install instructions](https://github.com/tonsky/FiraCode/wiki/MATLAB-for-Windows-Instructions)
+
 ### Enabling ligatures
 
 You need to explicitly enable ligatures support in following editors:
@@ -16,6 +16,7 @@ You need to explicitly enable ligatures support in following editors:
 - [LaTeX](https://github.com/tonsky/FiraCode/wiki/LaTeX-instructions)
 - [LightTable](https://github.com/tonsky/FiraCode/wiki/LightTable-instructions)
 - [MacVim](https://github.com/tonsky/FiraCode/wiki/MacVim-instructions)
+- [MATLAB Install instructions](https://github.com/tonsky/FiraCode/wiki/MATLAB-for-Windows-Instructions)
 - [Sublime Text](https://github.com/tonsky/FiraCode/wiki/Sublime-Text-Instructions)
 - [VS Code](https://github.com/tonsky/FiraCode/wiki/VS-Code-Instructions)
 - [Notepad++](https://github.com/tonsky/FiraCode/wiki/Notepad-Plus-Plus-instructions)
