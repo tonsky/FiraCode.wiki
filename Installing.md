@@ -40,7 +40,7 @@ In the [downloaded TTF folder](https://github.com/tonsky/FiraCode/tree/master/di
 
 *or*
 
-On Windows 10 open the System Settings, go to Fonts and drag and drop the the font files fro the ttf folder into the drop area indicated at the top of the dialog.
+On Windows 10 open the System Settings, go to Fonts and drag and drop the the font files from the ttf folder into the drop area indicated at the top of the dialog.
 
 *or*
 
