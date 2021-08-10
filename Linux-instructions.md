@@ -42,11 +42,6 @@ sudo eopkg install font-firacode-ttf
 ```bash
 xbps-install font-firacode
 ```
-### Ubuntu 
-```bash
-sudo apt install fonts-firacode
-```
-
 ## Manual Installation
 
 With most desktop-oriented distributions, double-clicking each font file in the ttf folder and selecting “Install font” should be enough. If it isn’t, create and run download_and_install.sh script:
