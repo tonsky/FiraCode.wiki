@@ -1,6 +1,6 @@
 ## macOS
 
-In the [downloaded TTF folder](https://github.com/tonsky/FiraCode/tree/master/distr/ttf):
+In the [downloaded TTF folder](https://github.com/tonsky/FiraCode/releases):
 
 1. Select all font files
 1. Right click and select `Open` (alternatively `Open With Font Book`)
