@@ -58,7 +58,7 @@ else
 fi
 
 version=5.2
-zip=$Fira_Code_v${version}.zip
+zip=Fira_Code_v${version}.zip
 curl --fail --location --show-error https://github.com/tonsky/FiraCode/releases/download/${version}/${zip} --output ${zip}
 unzip -o -q -d ${fonts_dir} ${zip}
 rm ${zip}
