@@ -53,3 +53,7 @@ On Windows 10 open the System Settings, go to Fonts and drag and drop the the fo
   scoop bucket add nerd-fonts
   scoop install firacode
   ```
+
+## Android
+
+TODO
