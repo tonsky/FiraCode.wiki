@@ -17,8 +17,8 @@ You need to explicitly enable ligatures support in following editors:
 - [LightTable](https://github.com/tonsky/FiraCode/wiki/LightTable-instructions)
 - [MacVim](https://github.com/tonsky/FiraCode/wiki/MacVim-instructions)
 - [MATLAB Install instructions](https://github.com/tonsky/FiraCode/wiki/MATLAB-for-Windows-Instructions)
+- [Notepad++](https://github.com/tonsky/FiraCode/wiki/Notepad-Plus-Plus-instructions)
 - [Sublime Text](https://github.com/tonsky/FiraCode/wiki/Sublime-Text-Instructions)
 - [VS Code](https://github.com/tonsky/FiraCode/wiki/VS-Code-Instructions)
-- [Notepad++](https://github.com/tonsky/FiraCode/wiki/Notepad-Plus-Plus-instructions)
 
 For other editors it must be enough to simply select Fira Code as your font of choice. [Full list of supported editors](https://github.com/tonsky/FiraCode#editor-support)
