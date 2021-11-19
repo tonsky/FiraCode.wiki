@@ -21,4 +21,4 @@ You need to explicitly enable ligatures support in following editors:
 - [Sublime Text](https://github.com/tonsky/FiraCode/wiki/Sublime-Text-Instructions)
 - [VS Code](https://github.com/tonsky/FiraCode/wiki/VS-Code-Instructions)
 
-For other editors it must be enough to simply select Fira Code as your font of choice. [Full list of supported editors](https://github.com/tonsky/FiraCode#editor-support)
+For other editors it must be enough to simply select Fira Code as your font of choice. [Full list of compatible editors](https://github.com/tonsky/FiraCode#editor-compatibility-list)
