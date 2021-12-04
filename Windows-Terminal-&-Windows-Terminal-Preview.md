@@ -1,8 +1,7 @@
 ## Requirements
 
-Make sure you have [installed the program](https://www.microsoft.com/store/productId/9N8G5RFZ9XK3).
-
-Make sure you have [installed the font](https://github.com/tonsky/FiraCode/wiki/Installing).
+* [Windows Terminal](https://www.microsoft.com/store/productId/9N8G5RFZ9XK3).
+* [Fira Code](https://github.com/tonsky/FiraCode/wiki/Installing).
 
 ## Open the Windows Terminal settings.json file
 
