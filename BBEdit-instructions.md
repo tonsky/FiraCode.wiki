@@ -1,4 +1,4 @@
-**Only supported version is v. 11**
+**Only supported versions are v. 11 and 14.6+**
 
 ## Installing
 
