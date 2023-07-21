@@ -11,7 +11,7 @@ Starting from v5, Fira Code does not distribute OTF. All packages here that have
 
 ### Arch Linux
 
-Fira Code package is available in the official repository: [ttf-fira-code](https://www.archlinux.org/packages/community/any/ttf-fira-code/).
+Fira Code package is available in the official repository: [ttf-fira-code](https://archlinux.org/packages/extra/any/ttf-fira-code/).
 
 Variant of Fira Code package is available in the AUR: [otf-fira-code-git](https://aur.archlinux.org/packages/otf-fira-code-git/).
 
