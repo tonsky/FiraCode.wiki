@@ -58,4 +58,4 @@ To avoid possible bugs, you must uninstall Fira Code 1.x before installing Fira 
 
 ### Useful extensions
 
-- [Disable ligatures in unwanted contexts](https://marketplace.visualstudio.com/items?itemName=kshetline.ligatures-limited)
+- [Disable ligatures in unwanted contexts](https://marketplace.visualstudio.com/items?itemName=kshetline.ligatures-limited) (be aware [of the issues](https://github.com/kshetline/ligatures-limited/issues))
