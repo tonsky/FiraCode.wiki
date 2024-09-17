@@ -35,12 +35,9 @@ In the [downloaded TTF folder](https://github.com/tonsky/FiraCode/releases):
 ## Windows
 
 - Download the latest font zip file [Fira_Code_v6.2.zip](https://github.com/tonsky/FiraCode/releases/download/6.2/Fira_Code_v6.2.zip)
+- Windows 10: unzip it into real folder
+- Windows 10: "Unblock" each font file before installing (Right-click each font file -> Properties -> check Unblock next to Security at the bottom of the General tab -> Click OK) _Note: Skipping this step may cause the Fira Code fonts to intermittently stop working in VS Code, even though the fonts still appear in other programs._
 - In the ttf folder, double-click each font file, click “Install font”; to install all at once, select all files, right-click, and choose “Install”
-- On some systems (especially Windows 10), you may need to "Unblock" each font file before installing. To do so, right-click each font file, click Properties, then check Unblock next to Security at the bottom of the General tab. Click OK, and then install. _Note: Skipping this step may cause the Fira Code fonts to intermittently stop working in VS Code, even though the fonts still appear in other programs._
-
-*or*
-
-On Windows 10 open the System Settings, go to Fonts and drag and drop the the font files from the ttf folder into the drop area indicated at the top of the dialog.
 
 *or*
 
