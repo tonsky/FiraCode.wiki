@@ -4,7 +4,7 @@ Make sure you [install the font](https://github.com/tonsky/FiraCode/wiki/Install
 
 ### Enable the font
 
-* Select the font in **Notepad++** via _**`Settings `**_> _**`Style Configurator...`**_ > _**`Global Styles`**_> _**`Global Override`**_.
+* Select the font in **Notepad++** via _**`Settings `**_> _**`Style Configurator...`**_ > _**`Global Styles`**_> _**`Default font`**_.
 >![Menu](https://user-images.githubusercontent.com/9272498/93482134-fb342b00-f8c4-11ea-98af-8d304101ce79.png)
 * Select *Fira Code* for the font style, turn on _**`Enable global font`**_ and save & close.
 >![Configurator window](https://user-images.githubusercontent.com/9272498/93482280-2880d900-f8c5-11ea-8823-78349b5f8878.png)
