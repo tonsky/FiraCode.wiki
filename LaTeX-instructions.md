@@ -71,3 +71,19 @@ A<-www>>=B
 \end{verbatim}
 \end{document}
 ```
+
+## Note
+
+If
+
+```
+\setmonofont{Fira Code}
+```
+
+does not work, then
+
+```
+\setmonofont{FiraCode-Regular.ttf}
+```
+
+might work (see #1621)
