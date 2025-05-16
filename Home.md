@@ -21,5 +21,6 @@ You need to explicitly enable ligatures support in following editors:
 - [Sublime Text](https://github.com/tonsky/FiraCode/wiki/Sublime-Text-Instructions)
 - [VS Code](https://github.com/tonsky/FiraCode/wiki/VS-Code-Instructions)
 - [Windows Terminal & Windows Terminal Preview](https://github.com/tonsky/FiraCode/wiki/Windows-Terminal-&-Windows-Terminal-Preview)
+- [Zed](https://github.com/tonsky/FiraCode/wiki/Zed-Instructions)
 
 For other editors it should be enough to simply select Fira Code as your font of choice. [Full list of compatible editors](https://github.com/tonsky/FiraCode#editor-compatibility-list)
